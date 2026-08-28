@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Isah Jr | My Website</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f4f7f6;
+            color: #222;
+        }
+
+        nav {
+            background: #006400;
+            padding: 18px;
+            text-align: center;
+        }
+
+        nav h2 {
+            color: white;
+            margin: 0;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 80px 20px;
+        }
+
+        .hero h1 {
+            font-size: 42px;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            font-size: 18px;
+            color: #555;
+        }
+
+        button {
+            margin-top: 20px;
+            padding: 14px 28px;
+            border: none;
+            border-radius: 8px;
+            background: #006400;
+            color: white;
+            font-size: 16px;
+        }
+      .about {
+    background: white;
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.about h2 {
+    font-size: 30px;
+    color: #006400;
+}
+
+.about p {
+    max-width: 600px;
+    margin: auto;
+    line-height: 1.6;
+}
+      .services {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.services h2 {
+    font-size: 30px;
+    color: #006400;
+    margin-bottom: 30px;
+}
+
+.service-box {
+    background: white;
+    padding: 25px;
+    margin: 15px auto;
+    max-width: 500px;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+.service-box h3 {
+    margin-top: 0;
+}
+      .contact {
+    background: #eaf4ee;
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.contact h2 {
+    color: #006400;
+    font-size: 30px;
+}
+
+form {
+    max-width: 500px;
+    margin: 25px auto;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 14px;
+    margin: 8px 0;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+textarea {
+    height: 130px;
+    resize: vertical;
+}
+    </style>
+</head>
+
+<body>
+
+    <nav>
+        <h2> ISAH JR</h2>
+    </nav>
+
+    <section class="hero">
+
+        <h1>Welcome 👋</h1>
+
+        <p>
+            This is my first real website.
+            I'm learning how to build websites using my phone.
+        </p>
+
+        <button onclick="sayHello()">Click Me</button>
+      
+    </section>
+      <section class="about">
+
+    <h2>About Me</h2>
+
+    <p>
+        Hi! I'm Isah Jr. I'm learning web development
+        and building websites using my phone.
+    </p>
+
+      </section>
+  <section class="services">
+
+    <h2>My Services</h2>
+
+    <div class="service-box">
+        <h3>🎨 Graphic Design</h3>
+        <p>I create flyers, posters and social media designs.</p>
+    </div>
+
+    <div class="service-box">
+        <h3>💻 Web Design</h3>
+        <p>I am learning to create modern and responsive websites.</p>
+    </div>
+
+    <div class="service-box">
+        <h3>📱 Social Media Design</h3>
+        <p>I create designs that can be used on social media.</p>
+    </div>
+
+  </section>
+  <section class="contact">
+
+    <h2>Contact Me</h2>
+
+    <p>Have a project or question? Send me a message.</p>
+
+    <form onsubmit="sendMessage(event)">
+
+        <input type="text" id="name" placeholder="Your Name" required>
+
+        <input type="email" id="email" placeholder="Your Email" required>
+
+        <textarea id="message" placeholder="Your Message" required></textarea>
+
+        <button type="submit">Send Message</button>
+
+    </form>
+
+  </section>
+    <script>
+     
+    </script>
+
+</body>
+</html>
